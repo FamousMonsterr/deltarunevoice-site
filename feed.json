@@ -18,6 +18,21 @@
  ],
  "items": [
   {
+   "id": "https://famousmonsterr.github.io/deltarune/what-we-know/ru",
+   "url": "https://famousmonsterr.github.io/deltarunevoice-site/#post-what-we-know-ru",
+   "title": "Что известно о DELTARUNE",
+   "language": "ru",
+   "content_html": "<p>Как и предшественница, DELTARUNE говорит восьмибитными пиканьями, и лишь пара коротких сэмплов у боссов похожа на голос. Текст официально существует на английском и японском, остальные переводы фанатские. Фанаты записали много дубляжей для YouTube, но единого мода, который озвучивает все главы внутри игры, нет. Каждая новая глава меняет файлы игры, так что голосовой мод придётся подстраивать после каждого выхода. Игра одиночная, античита в ней нет. Потенциал большой. На выходах глав аудитория поднимается выше пятидесяти тысяч игроков, а текст компактный.</p>",
+   "date_published": "2026-12-19T12:00:00Z",
+   "tags": [
+    "game:deltarune",
+    "lang:ru",
+    "type:status",
+    "ai-generated",
+    "fan-mod"
+   ]
+  },
+  {
    "id": "https://famousmonsterr.github.io/deltarune/page-opened/ru",
    "url": "https://famousmonsterr.github.io/deltarunevoice-site/#post-page-opened-ru",
    "title": "Открылась страница проекта",
@@ -27,6 +42,21 @@
    "tags": [
     "game:deltarune",
     "lang:ru",
+    "type:status",
+    "ai-generated",
+    "fan-mod"
+   ]
+  },
+  {
+   "id": "https://famousmonsterr.github.io/deltarune/what-we-know/en",
+   "url": "https://famousmonsterr.github.io/deltarunevoice-site/#post-what-we-know-en",
+   "title": "What we know about DELTARUNE",
+   "language": "en",
+   "content_html": "<p>Like its predecessor, DELTARUNE talks in 8-bit beeps, and only a couple of short samples for bosses sound like a voice. The text exists officially in English and Japanese. The rest are fan translations. Fans have recorded many dubs for YouTube, but there is no single mod that voices all the chapters inside the game. Each new chapter changes the game files, so a voice mod has to be adapted after every release. The game is single-player with no anti-cheat. The potential is large. On chapter releases the audience rises past fifty thousand players, and the text is compact.</p>",
+   "date_published": "2026-12-19T12:00:00Z",
+   "tags": [
+    "game:deltarune",
+    "lang:en",
     "type:status",
     "ai-generated",
     "fan-mod"

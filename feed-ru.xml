@@ -6,11 +6,25 @@
 <atom:link href="https://famousmonsterr.github.io/deltarunevoice-site/feed-ru.xml" rel="self" type="application/rss+xml"/>
 <description>DELTARUNE comes out in chapters and has no voice acting. This project plans to voice it chapter by chapter, starting in Russian.</description>
 <language>ru</language>
-<lastBuildDate>Sat, 19 Dec 2026 12:58:35 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 13:07:18 +0000</lastBuildDate>
 <generator>FamousMonsterr site builder</generator>
 <category>game:deltarune</category>
 <category>ai-generated</category>
 <category>fan-mod</category>
+<item>
+<title>Что известно о DELTARUNE</title>
+<link>https://famousmonsterr.github.io/deltarunevoice-site/#post-what-we-know-ru</link>
+<guid isPermaLink="false">https://famousmonsterr.github.io/deltarune/what-we-know/ru</guid>
+<pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+<dc:language>ru</dc:language>
+<category>game:deltarune</category>
+<category>lang:ru</category>
+<category>type:status</category>
+<category>ai-generated</category>
+<category>fan-mod</category>
+<description>Как и предшественница, DELTARUNE говорит восьмибитными пиканьями, и лишь пара коротких сэмплов у боссов похожа на голос. Текст официально существует на английском и японском, остальные переводы фанатские. Фанаты записали много дубляжей для YouTube, но единого мода, который озвучивает все главы внутри игры, нет. Каждая новая глава меняет файлы игры, так что голосовой мод придётся подстраивать после каждого выхода. Игра одиночная, античита в ней нет. Потенциал большой. На выходах глав аудитория поднимается выше пятидесяти тысяч игроков, а текст компактный.</description>
+<content:encoded><![CDATA[<p>Как и предшественница, DELTARUNE говорит восьмибитными пиканьями, и лишь пара коротких сэмплов у боссов похожа на голос. Текст официально существует на английском и японском, остальные переводы фанатские. Фанаты записали много дубляжей для YouTube, но единого мода, который озвучивает все главы внутри игры, нет. Каждая новая глава меняет файлы игры, так что голосовой мод придётся подстраивать после каждого выхода. Игра одиночная, античита в ней нет. Потенциал большой. На выходах глав аудитория поднимается выше пятидесяти тысяч игроков, а текст компактный.</p>]]></content:encoded>
+</item>
 <item>
 <title>Открылась страница проекта</title>
 <link>https://famousmonsterr.github.io/deltarunevoice-site/#post-page-opened-ru</link>
