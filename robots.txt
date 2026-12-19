@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://famousmonsterr.github.io/deltarunevoice-site/sitemap.xml
