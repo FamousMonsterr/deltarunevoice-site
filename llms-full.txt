@@ -52,6 +52,30 @@ The list of games slides out from the right edge of the page.
 
 ## Common questions
 
+### Will the voice-over be free?
+
+Yes. Finished packs come out free for everyone. The studio fundraiser is open on Boosty with a dedicated goal for DELTARUNE, and a subscription is support only, with no closed builds or early access.
+
+### Is this an official voice-over?
+
+No. This is an unofficial fan project made by one person and an AI agent, not connected with the developer or publisher of the game.
+
+### Are real actors' voices used or cloned?
+
+No. Every voice is synthesized from a written description of the character. No real actor's voice is used or cloned.
+
+### Are there already voice-over mods or dubs?
+
+Fans have recorded many third-party dubs for YouTube, yet no single voice-over mod exists for all chapters inside the game itself.
+
+### When will it be released?
+
+I do not promise release dates. News appears on this page, in the RSS feed and in the JSON Feed whenever the next milestone is ready.
+
+### Does the mod contain game files or risk a ban?
+
+No. DELTARUNE is single-player with no anti-cheat, so a voice mod carries no ban risk. The pack contains no game files and installs onto your own PC copy.
+
 ### Does DELTARUNE have voice acting?
 
 No. The game comes out in chapters and has no voice acting. The official languages are English and Japanese, and no voice-over mod exists for the game itself.
@@ -59,30 +83,6 @@ No. The game comes out in chapters and has no voice acting. The official languag
 ### Is there a Russian voice-over mod for DELTARUNE?
 
 Not yet. FamousMonsterr plans Russian voices for the chapters that are already out, and each new chapter gets its voices after release. The game updates often, so the mod is maintained alongside it.
-
-### Is the voice-over free?
-
-Yes. Episodes come out free for everyone. A subscription on Boosty is support only, with no closed materials and no early access.
-
-### Are real actors' voices used?
-
-No. Every voice is synthesized from a written description of a character. No actor's voice is used or cloned.
-
-### Is this an official voice-over?
-
-No. It is an unofficial fan project, not connected with the makers or the publisher of the game. The mod adds itself to your own copy of the game and contains no game files.
-
-### When will it be released?
-
-There is no date yet. Episodes come out when they are ready. News appears on this page and in the RSS feed.
-
-### How can I support it?
-
-With a small donation on Boosty; the fundraiser is already open. The money pays for new languages and the next games. A link to this page, sent to someone who plays, helps too.
-
-### How do I follow the project?
-
-Subscribe to the RSS feed. Every post carries tags for the game, the language and the type of post, so a reader can show one game or one language only.
 
 ## Pages
 

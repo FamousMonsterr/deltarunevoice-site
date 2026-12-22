@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <!-- Виньетка раздела «Поддержка»: маленький городок в вечернем свете, фонарь, мостовая и отражение кристаллов с письмом. -->
+  <g stroke="#151d2e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- вечернее небо -->
+    <rect width="800" height="334" fill="#f3dfc2" stroke="none"/>
+    <rect x="0" y="0" width="800" height="176" fill="#c7d5ec" stroke="none" opacity="0.58"/>
+    <rect x="0" y="176" width="800" height="158" fill="#f5d2a4" stroke="none" opacity="0.72"/>
+    <circle cx="628" cy="112" r="46" fill="#fff2d6" stroke="#d6a169" stroke-width="2.5"/>
+
+    <!-- дальние холмы и хвойные деревья -->
+    <path d="M0,290 C130,236 280,256 420,232 C560,210 690,248 800,228 V334 H0 Z" fill="#8e9fc2" stroke="none" opacity="0.45"/>
+    <g fill="#2b5550" stroke="#151d2e" stroke-width="2.5">
+      <polygon points="74,312 104,228 134,312"/>
+      <polygon points="104,312 128,246 152,312"/>
+      <polygon points="688,312 716,222 744,312"/>
+      <polygon points="722,312 748,246 774,312"/>
+    </g>
+
+    <!-- два осенних дерева у крайних домов -->
+    <g>
+      <rect x="46" y="274" width="12" height="58" fill="#5e4332"/>
+      <circle cx="52" cy="252" r="34" fill="#cf7e32"/>
+      <circle cx="72" cy="264" r="24" fill="#e6a75a"/>
+    </g>
+    <g>
+      <rect x="650" y="272" width="12" height="60" fill="#5e4332"/>
+      <circle cx="656" cy="250" r="32" fill="#d9893d"/>
+    </g>
+
+    <!-- домики маленького городка -->
+    <!-- левый дом -->
+    <rect x="164" y="214" width="136" height="120" fill="#fcfbf8"/>
+    <polygon points="148,216 232,158 316,216" fill="#2c4470"/>
+    <rect x="192" y="242" width="28" height="32" rx="2" fill="#ffd98a"/>
+    <line x1="206" y1="242" x2="206" y2="274" stroke-width="2"/>
+    <rect x="242" y="242" width="28" height="32" rx="2" fill="#ffd98a"/>
+    <line x1="256" y1="242" x2="256" y2="274" stroke-width="2"/>
+    <rect x="216" y="288" width="32" height="46" fill="#785239"/>
+
+    <!-- центральный высокий дом -->
+    <rect x="330" y="182" width="152" height="152" fill="#f3f2ec"/>
+    <polygon points="316,184 406,118 496,184" fill="#1b4d8f"/>
+    <rect x="358" y="210" width="30" height="34" rx="2" fill="#ffe1a1"/>
+    <rect x="424" y="210" width="30" height="34" rx="2" fill="#ffe1a1"/>
+    <circle cx="406" cy="158" r="12" fill="#ffe1a1"/>
+    <rect x="388" y="276" width="36" height="58" fill="#5e4332"/>
+
+    <!-- правый дом -->
+    <rect x="514" y="226" width="120" height="108" fill="#fcfbf8"/>
+    <polygon points="500,228 574,174 648,228" fill="#47549c"/>
+    <rect x="540" y="250" width="28" height="30" rx="2" fill="#ffd98a"/>
+    <rect x="586" y="250" width="28" height="30" rx="2" fill="#ffd98a"/>
+    <rect x="562" y="294" width="28" height="40" fill="#785239"/>
+
+    <!-- уличный фонарь на переднем плане -->
+    <rect x="306" y="208" width="8" height="128" fill="#151d2e"/>
+    <rect x="296" y="328" width="28" height="10" rx="2" fill="#151d2e"/>
+    <circle cx="310" cy="196" r="46" fill="#ffd98a" stroke="none" opacity="0.28"/>
+    <polygon points="296,208 302,184 318,184 324,208" fill="#fff2d6"/>
+    <polygon points="292,184 310,170 328,184" fill="#151d2e"/>
+
+    <!-- линия поверхности / переход в отражение Тёмного мира -->
+    <rect x="0" y="334" width="800" height="166" fill="#111d34" stroke="none"/>
+    <line x1="0" y1="334" x2="800" y2="334" stroke="#6ec6ff" stroke-width="3"/>
+
+    <!-- шахматная мостовая внизу -->
+    <g stroke="none" opacity="0.52">
+      <rect x="0" y="334" width="80" height="40" fill="#22355c"/>
+      <rect x="160" y="334" width="80" height="40" fill="#22355c"/>
+      <rect x="320" y="334" width="80" height="40" fill="#22355c"/>
+      <rect x="480" y="334" width="80" height="40" fill="#22355c"/>
+      <rect x="640" y="334" width="80" height="40" fill="#22355c"/>
+      <rect x="80" y="374" width="80" height="44" fill="#1b2c4e"/>
+      <rect x="240" y="374" width="80" height="44" fill="#1b2c4e"/>
+      <rect x="400" y="374" width="80" height="44" fill="#1b2c4e"/>
+      <rect x="560" y="374" width="80" height="44" fill="#1b2c4e"/>
+      <rect x="720" y="374" width="80" height="44" fill="#1b2c4e"/>
+    </g>
+
+    <!-- синие кристаллы по краям нижней полосы -->
+    <polygon points="84,486 106,396 132,418 134,486" fill="#3d9be0"/>
+    <polygon points="122,486 144,424 166,440 164,486" fill="#6ec6ff"/>
+    <polygon points="636,486 634,438 656,420 678,486" fill="#6ec6ff"/>
+    <polygon points="668,486 672,412 698,392 718,486" fill="#3d9be0"/>
+
+    <!-- открытый конверт / письмо с ромбовидной печатью -->
+    <g transform="translate(302, 372)">
+      <rect x="0" y="22" width="196" height="96" rx="6" fill="#fcfbf8"/>
+      <polygon points="0,24 98,82 196,24" fill="#e6eaf3"/>
+      <line x1="0" y1="116" x2="72" y2="66" stroke="#949ed4" stroke-width="2.5"/>
+      <line x1="196" y1="116" x2="124" y2="66" stroke="#949ed4" stroke-width="2.5"/>
+      <polygon points="98,58 118,76 98,94 78,76" fill="#3d9be0"/>
+      <polygon points="98,66 108,76 98,86 88,76" fill="#dff4ff" stroke="none"/>
+    </g>
+
+    <!-- вечерние звёзды-ромбы в небе -->
+    <polygon points="116,90 121,98 116,106 111,98" fill="#fff2d6" stroke="none"/>
+    <polygon points="484,74 490,84 484,94 478,84" fill="#fff2d6" stroke="none"/>
+    <polygon points="732,148 737,156 732,164 727,156" fill="#fff2d6" stroke="none"/>
+  </g>
+</svg>
